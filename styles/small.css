@@ -1,0 +1,194 @@
+:root {
+  --color-primary: #2b3189;
+  --color-secondary: #412600;
+  /* greyscale*/
+  --color-mygrey-05: lab(98% 0 0);
+  --color-mygrey-10: lab(97% 0 0);
+  --color-mygrey-20: lab(91% 0 0);
+  --color-mygrey-30: lab(85% 0 0);
+  --color-mygrey-40: lab(66% 0 0);
+  --color-mygrey-50: lab(48% 0 0);
+  --color-mygrey-60: lab(34% 0 0);
+  --color-mygrey-70: lab(27% 0 0);
+  --color-mygrey-80: lab(15% 0 0);
+  --color-mygrey-90: lab(8% 0 0);
+  --color-mygrey-95: lab(3% 0 0);
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: rgb(183, 159, 106);
+    display: none;
+    
+}
+
+nav ul {
+    margin: 0;
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li:hover {
+    background-color: beige;
+}
+
+nav a {
+    display: block;
+    font-size: .8rem;
+    font-weight: 400;
+    color: #b3b3b3;
+    text-decoration: none;
+    padding: .85rem 10px;
+}
+
+nav.show {
+    display: block;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    color: #232323;
+    cursor: pointer;
+    font-size: 2rem;
+    font-family: Verdana;
+}
+
+.hamburger::before {
+    content: "\2630";
+}
+
+.hamburger.show::before {
+    content: "\00d7";
+}
+
+/******* Main Stuff ******/
+h1 {
+    font-size: 1.8rem;
+    color: #343d56eb;
+    font-weight:400;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.schedule {
+    border-collapse: collapse;
+    margin: 1rem 10px;
+    color: var(--color-mygrey-70);
+    font-size: .7rem;
+}
+.schedule tr {
+    border-bottom: 1px solid var(--color-mygrey-20);
+    &:hover {background-color: var(--color-mygrey-05);}
+}
+
+.schedule th {
+    background-color: var(--color-secondary);
+    color: var(--color-mygrey-05);
+    padding: 1rem 0;
+}
+
+.schedule td {
+    padding: 5px;
+    vertical-align: top;
+}
+
+.schedule p {
+    margin: 0;
+    padding: 0;
+}
+
+.schedule .time {
+    font-weight: 700;
+    font-size: .7rem;
+    color: var(--color-mygrey-40);
+}
+
+.schedule .title {
+    font-weight: 600;
+    color: var(--color-primary);
+    padding-bottom: 5px;
+} 
+
+.schedule .name {
+    font-weight: 600;
+    color: var(--color-secondary);
+    text-align: center;
+}
+
+.schedule img {
+    display: block;
+    width: 75px;
+    height: auto;
+    border-radius: 15px;
+    margin: auto;
+}
+
+.schedule .description {
+    font-weight: 600;
+    color: var(--color-mygrey-50);
+    font-size: .7rem;
+    text-align: center;
+}
+/**** Images ****/
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero h1 {
+    box-sizing: border-box;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 10px;
+    background-color: var(--color-primary);
+    opacity: 60%;
+    width: 100%;
+    color: var(--color-mygrey-05);
+}
+
+
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding: 0 10px;
+}
+
+/**** Footer ****/
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    background-color: bisque;
+    padding: 1rem 0;
+}
+
+.social {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.social img {
+    width: 32px;
+    height: 32px;
+    padding: 5px;
+}
+
+.footer p {
+    margin: 0;
+}
